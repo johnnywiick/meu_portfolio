@@ -1,5 +1,7 @@
 # 👨‍💻 Portfólio — Johnny Marcos
 
+🌐 **Demo:** [johnnywiick.github.io/meu_portfolio](https://johnnywiick.github.io/meu_portfolio/)
+
 > Portfólio pessoal e catálogo de projetos com estética "High-Tech, Low-Life" e design de terminal.
 
 ![Status](https://img.shields.io/badge/Status-Em%20Produção-brightgreen)
@@ -49,3 +51,23 @@ O objetivo principal é centralizar minha trajetória profissional, proficiênci
 - 📸 **QR_CODE_STUDIO** (Ferramenta utilitária de geração de QR Codes)
 
 ---
+
+---
+
+## 🔧 Como rodar localmente
+
+```bash
+git clone https://github.com/johnnywiick/meu_portfolio.git
+cd meu_portfolio
+# abra o index.html no navegador ou use um servidor estático:
+python -m http.server 5500
+# acesse http://127.0.0.1:5500
+```
+
+## 🚀 Deploy
+
+Hospedado no **GitHub Pages**: qualquer push na branch `main` atualiza o site automaticamente.
+
+## 👨‍💻 Desenvolvido por
+
+**Johnny Marcos** — [GitHub](https://github.com/johnnywiick) · [LinkedIn](https://www.linkedin.com/in/johnnymarcos2013/)
